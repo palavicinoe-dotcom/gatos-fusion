@@ -1,0 +1,10 @@
+{
+  "name": "Gatos Fusión",
+  "short_name": "Gatos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffe9c7",
+  "theme_color": "#ff9f43",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
